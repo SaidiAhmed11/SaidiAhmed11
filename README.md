@@ -47,7 +47,6 @@ I bring **hands-on experience across the full software lifecycle**: architecture
 ---
 
 ## 📂 Selected Projects
-Here are a few highlights — replace the `#` with your live links or GitHub repos:
 
 - [🎵 ML-Powered Music Streaming Platform](#) – Built a full-featured platform with **recommendation engine** using TensorFlow & K-Means.  
 - [🚚 AI Delivery Optimization System](#) – Reduced operational costs by 20% using predictive algorithms.  
